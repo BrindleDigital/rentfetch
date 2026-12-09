@@ -1,5 +1,9 @@
 # Changes
 
+## 0.39.16
+
+* Allow manually authored, published child Pages under `/floorplans/` to load instead of returning a 404. An exact matching published Page takes priority over a single floor plan; draft, private, and trashed Pages leave floor plan routing unchanged.
+
 ## 0.39.15
 
 * Remove saving of the retired Yardi Voyager-code conversion setting.
