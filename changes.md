@@ -3,6 +3,7 @@
 ## 0.39.16
 
 * Allow manually authored, published child Pages under `/floorplans/` to load instead of returning a 404. An exact matching published Page takes priority over a single floor plan; draft, private, and trashed Pages leave floor plan routing unchanged.
+* Preserve deeper child Pages and native Page Break pagination under the floor plan URL base, including sites with a permalink prefix.
 
 ## 0.39.15
 

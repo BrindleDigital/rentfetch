@@ -109,6 +109,7 @@ Start from your WordPress dashboard.
 = 0.39.16 =
 
 * Allow manually authored, published child Pages under /floorplans/ to load, taking priority over single floor plans at the same URL. Draft, private, and trashed Pages leave floor plan routing unchanged.
+* Preserve deeper child Pages and native Page Break pagination under the floor plan URL base.
 
 = 0.39.15 =
 

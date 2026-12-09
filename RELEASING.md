@@ -34,6 +34,10 @@ The marketing site's WordPress credentials are separate from WordPress.org SVN.
    ```
 
    Run these commands from the Rent Fetch plugin checkout in the main dev Cove site.
+   Routing changes also need `tests/test-floorplan-page-routing-wordpress.php`, run
+   with WP-CLI `eval-file` on a disposable, test-prefixed site with Rent Fetch active
+   and pretty permalinks enabled. This suite creates and removes its own records;
+   do not run it on the main dev site or a client site.
 4. **Remember the marketing-site change notes.** Ask the person releasing the
    update for access to `rentfetch.io` if current authorized access is unavailable.
    When an agent is helping, request credentials through the available secure
