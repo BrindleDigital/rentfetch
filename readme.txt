@@ -4,7 +4,7 @@ Tags: apartments, properties, yardi, entrata, appfolio
 Requires at least: 6.4
 Tested up to: 7.0
 Requires PHP: 7.3
-Stable tag: 0.39.16
+Stable tag: 0.39.17
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -105,6 +105,11 @@ Start from your WordPress dashboard.
 7. Add a shortcode to display what you'd like to display (there's a one-click copy list of available shortcodes on one of the plugin settings pages).
 
 == Changelog ==
+
+= 0.39.17 =
+
+* Mark Rent Manager unit amenities as a synced field in the unit editor for use with Rent Fetch Sync 0.16.16 and Rent Fetch API 0.4.17.
+* Keep unit features containing ampersands and apostrophes together in the desktop and mobile floor plan lists.
 
 = 0.39.16 =
 

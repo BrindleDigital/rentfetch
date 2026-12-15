@@ -155,6 +155,7 @@ function rentfetch_unit_syncing_fields_rentmanager( $array_fields, $post_id ) {
 		'property_id',
 		'floorplan_id',
 		'unit_id',
+		'amenities',
 		'baths',
 		'beds',
 		'floorplan_image_url',

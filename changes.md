@@ -1,5 +1,10 @@
 # Changes
 
+## 0.39.17
+
+* Mark Rent Manager unit amenities as a synced field in the unit editor for use with Rent Fetch Sync 0.16.16 and Rent Fetch API 0.4.17.
+* Keep unit features containing ampersands and apostrophes together in the desktop and mobile floor plan lists.
+
 ## 0.39.16
 
 * Allow manually authored, published child Pages under `/floorplans/` to load instead of returning a 404. An exact matching published Page takes priority over a single floor plan; draft, private, and trashed Pages leave floor plan routing unchanged.

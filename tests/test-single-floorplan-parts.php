@@ -233,6 +233,10 @@ assert( in_array( array( 'rentfetch_floorplan_do_unit_table', 'rentfetch_floorpl
 assert( in_array( array( 'rentfetch_floorplan_do_unit_table', 'rentfetch_floorplan_unit_list' ), $GLOBALS['rentfetch_test_removed_actions'], true ) );
 
 assert( array( 'Balcony', 'Quartz Countertops' ) === rentfetch_single_floorplan_get_unit_amenities( ' Balcony, Quartz Countertops, Balcony ' ) );
+assert( array( 'Washer & Dryer', "Chef's Kitchen", 'Patio' ) === rentfetch_single_floorplan_get_unit_amenities( 'Washer &amp; Dryer, Chef&#039;s Kitchen; Patio' ) );
+ob_start();
+rentfetch_single_floorplan_unit_amenity_pills( 'Washer &amp; Dryer In Unit' );
+assert( '<span class="unit-amenity-pills"><span class="unit-amenity-pill">Washer &amp; Dryer In Unit</span></span>' === ob_get_clean() );
 assert( array( 'Patio', 'Pool View' ) === rentfetch_single_floorplan_get_unit_amenities( array( 'Patio', '', 'Pool View' ) ) );
 assert( array( 'Balcony', 'Quartz Countertops', 'Pool View' ) === rentfetch_single_floorplan_get_aggregated_unit_amenities() );
 

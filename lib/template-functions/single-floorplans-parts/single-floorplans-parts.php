@@ -275,7 +275,9 @@ function rentfetch_single_floorplans_parts_units() {
  * @return string[]
  */
 function rentfetch_single_floorplan_get_unit_amenities( $value ) {
-	$values = is_array( $value ) ? $value : preg_split( '/\s*[,;|]\s*/', (string) $value );
+	// Unit rows supply escaped text, while the feature summary supplies raw meta.
+	// Decode before splitting so an entity's semicolon stays inside its label.
+	$values = is_array( $value ) ? $value : preg_split( '/\s*[,;|]\s*/', html_entity_decode( (string) $value, ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
 	$values = array_map( 'sanitize_text_field', $values );
 
 	return array_values( array_unique( array_filter( $values ) ) );
